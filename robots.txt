@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /callback.html
+Sitemap: https://maassiiii.github.io/sitemap.xml
